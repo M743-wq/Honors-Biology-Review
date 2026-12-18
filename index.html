@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Honors Bio Semester 1 Review</title>
+<meta name="claude:search" content="Honors Biology semester 1 study site with six units. Each unit has short lessons with Got it checkboxes and a 10 question multiple choice quiz, 60 questions total. Grid paper background and colorful unit cards, like a chemistry review site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f6f7;--grid:#dfe7ea;--paper:#fff;--ink:#14232b;--mute:#4a5b66;--line:#cfd9de;--ok:#14803f;--okbg:#dcf3e4;--bad:#b3261e;--badbg:#fbe4e2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f171b;--grid:#1a272d;--paper:#17222818;--ink:#e8f0f3;--mute:#9db0ba;--line:#2c3d46;--ok:#6fdc9a;--okbg:#17352347;--bad:#ff8f86;--badbg:#3a1f1f}}
+:root[data-theme="dark"]{--bg:#0f171b;--grid:#1a272d;--paper:#172228;--ink:#e8f0f3;--mute:#9db0ba;--line:#2c3d46;--ok:#6fdc9a;--okbg:#173523;--bad:#ff8f86;--badbg:#3a1f1f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#172228;--okbg:#173523}}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px;min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+bar,.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+.brand{font-weight:800;white-space:nowrap;font-size:1.05rem;display:flex;gap:8px;align-items:center;color:var(--ink);text-decoration:none}
+.tabs{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+.tabs a{white-space:nowrap;padding:8px 14px;border-radius:9px;color:var(--mute);text-decoration:none;font-weight:600}
+.tabs a.on{background:var(--line);color:var(--ink)}
+#theme{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:9px;width:42px;height:42px;font-size:18px;cursor:pointer;flex:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #2c55d0;outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:22px 16px 70px}
+h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1.05;margin:10px 0 14px;font-weight:800;letter-spacing:-.02em}
+.lead{color:var(--mute);font-size:1.15rem;max-width:620px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{display:block;text-decoration:none;color:var(--ink);background:var(--paper);border:3px solid var(--c);border-radius:12px;padding:16px 18px 0;overflow:hidden}
+.card .n{font-weight:800;color:var(--c)}.card .sym{font-size:3.6rem;font-weight:800;line-height:1;color:var(--c);margin:2px 0 6px}
+.card h3{margin:0 0 6px;font-size:1.3rem;line-height:1.2}.card small{color:var(--mute);display:block;margin-bottom:12px;font-size:.95rem}
+.prog{height:12px;margin:0 -18px;background:color-mix(in srgb,var(--c) 18%,var(--paper))}.prog i{display:block;height:100%;background:var(--c);width:0}
+.head{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.head .sym{font-size:3.2rem;font-weight:800;color:var(--c);border:3px solid var(--c);border-radius:12px;padding:2px 14px;background:var(--paper);line-height:1.2}
+h2{margin:30px 0 10px;font-size:1.5rem}
+.sub{color:var(--mute);margin:0}
+details{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;margin:10px 0}
+summary{cursor:pointer;padding:12px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";color:var(--c);font-size:1.3rem;line-height:1}details[open] summary::after{content:"\2212"}
+.body{padding:0 16px 14px}.body ul{margin:0 0 10px;padding-left:20px}.body li{margin:5px 0}
+.got{display:inline-flex;gap:8px;align-items:center;font-weight:600;cursor:pointer;padding:6px 0}.got input{width:20px;height:20px;accent-color:var(--c)}
+.qs{display:grid;gap:14px}
+.q{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.q p{margin:0 0 8px;font-weight:700}.q p span{color:var(--c);margin-right:6px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:8px;padding:9px 12px;margin:6px 0;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--c)}.opt:disabled{cursor:default}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.fb{display:none;margin-top:8px;padding:9px 12px;background:color-mix(in srgb,var(--c) 14%,var(--paper));border-left:4px solid var(--c);border-radius:0 8px 8px 0;font-size:15.5px}
+.score{position:sticky;top:calc(env(safe-area-inset-top,0px) + 63px);z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--paper);border:2px solid var(--c);border-radius:10px;padding:8px 14px;margin:10px 0;font-weight:700}
+.btn{font:inherit;font-weight:700;font-size:15px;border:2px solid var(--c);color:var(--c);background:var(--paper);border-radius:9px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-block}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:28px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="bar"><a class="brand" href="#home">🧬 Bio Review</a><nav class="tabs" id="tabs" aria-label="Sections"></nav><button id="theme" type="button" aria-label="Switch light or dark theme">◐</button></div>
+<div class="wrap" id="app"></div>
+<script>
+const U=[
+{c:"#0f7b6c",s:"Lw",t:"Life, Homeostasis & Water",L:[
+["Characteristics of life",["Eight characteristics: cells, DNA, response to stimuli, homeostasis, growth and development, energy use, reproduction, evolution of populations.","Cells are the basic unit of life. Organisms can be unicellular or multicellular."]],
+["Homeostasis",["Maintaining stable internal conditions using feedback loops.","Blood glucose: insulin lowers high glucose by promoting uptake into cells.","Heat: shivering and vasoconstriction conserve or increase heat; sweating and vasodilation promote heat loss."]],
+["Properties of water",["Water is polar: partial positive and partial negative charges.","Hydrogen bonds are attractions between oppositely charged regions of neighboring water molecules. They are different from covalent and ionic bonds."]]],
+Q:[
+["Which is NOT one of the eight characteristics of life?",["Response to stimuli","Evolution of populations","Photosynthesis","Energy use"],2,"Photosynthesis happens only in some organisms, so it is not a universal characteristic."],
+["What is the basic unit of life?",["Atom","Cell","Tissue","Organ"],1,"All living things are made of one or more cells."],
+["Shivering and vasoconstriction help a body to:",["Lose heat","Conserve or increase heat","Lower blood glucose","Grow"],1,"They keep heat in and make more heat."],
+["Sweating and vasodilation help a body to:",["Promote heat loss","Raise body temperature","Store glucose","Make DNA"],0,"Both release heat from the body."],
+["After a meal blood glucose is high. What does insulin do?",["Stops cells from using glucose","Promotes glucose uptake into cells","Raises blood glucose more","Makes shivering start"],1,"Insulin helps cells take up glucose, lowering blood glucose."],
+["Feedback loops help organisms:",["Maintain stable internal conditions","Avoid all stimuli","Stop growing","Remove DNA"],0,"That is the definition of homeostasis."],
+["Water is a polar molecule because it has:",["No charge","Only negative charge","Partial positive and partial negative regions","Ionic bonds inside"],2,"Uneven sharing of electrons gives partial charges."],
+["A hydrogen bond is:",["Sharing electrons within a molecule","Transfer of electrons","An attraction between opposite partial charges of neighboring molecules","Always stronger than a covalent bond"],2,"Hydrogen bonds act between molecules."],
+["A plant bends toward a window. Which characteristic is shown?",["Reproduction","Response to stimuli","Evolution","Homeostasis only"],1,"Light is a stimulus, and the plant responds to it."],
+["Which pair of bond types are different from hydrogen bonding?",["Covalent and ionic","Polar and partial","Cell and DNA","Weak and attractive"],0,"Hydrogen bonds are separate from both covalent and ionic bonds."]]},
+{c:"#2c55d0",s:"Bm",t:"Biomolecules & Enzymes",L:[
+["Biomolecules",["Organic molecules contain carbon; monomers build polymers.","Carbohydrates (C,H,O): glucose; quick and short-term energy. Starch is a glucose polymer.","Lipids (C,H,O): fatty acids and glycerol; long-term storage, insulation, membranes. Phospholipids form membranes.","Proteins (C,H,O,N): amino acids; enzymes, structure, transport, growth and repair.","Nucleic acids (C,H,O,N,P): nucleotides; DNA stores genetic information."]],
+["Enzymes",["Biological catalysts, usually proteins, that lower activation energy. They are reusable and specific.","Substrate binds the active site, then products form.","Temperature and pH change activity; each enzyme has an optimum.","Denaturation changes the shape of the enzyme and its active site, so it can't bind substrate."]]],
+Q:[
+["Which element is in proteins but NOT in carbohydrates or lipids?",["Carbon","Hydrogen","Nitrogen","Oxygen"],2,"Proteins contain N in addition to C, H, O."],
+["Which biomolecule contains phosphorus?",["Carbohydrates","Lipids","Proteins","Nucleic acids"],3,"Nucleotides contain phosphate."],
+["Which biomolecule is best for long-term energy storage and insulation?",["Lipids","Monosaccharides","Nucleic acids","Enzymes"],0,"Lipids store a lot of energy and insulate."],
+["Starch is a polymer of:",["Amino acids","Nucleotides","Glucose","Fatty acids"],2,"Starch is made of many glucose units."],
+["Enzymes speed up reactions by:",["Adding heat","Lowering activation energy","Being used up","Changing the products"],1,"Catalysts lower the energy barrier."],
+["Why is an enzyme specific to its substrate?",["Its active site fits that substrate","It is a lipid","It has no shape","It is always denatured"],0,"Shape of the active site matches the substrate."],
+["Denaturation of an enzyme:",["Makes more substrate","Changes its shape and active site","Lowers temperature","Adds amino acids"],1,"The substrate can no longer bind well."],
+["Which can cause denaturation?",["Optimal pH","Extreme pH or high temperature","Adding substrate","Lower activation energy"],1,"Both change the enzyme's shape."],
+["Enzyme activity peaks at 40°C and drops sharply at 60°C. The optimal temperature is:",["20°C","40°C","60°C","Cannot tell"],1,"The peak of the graph shows optimum conditions."],
+["After catalyzing a reaction, an enzyme is:",["Destroyed","Turned into product","Unchanged and reusable","Turned into substrate"],2,"Enzymes are reusable."]]},
+{c:"#7442c0",s:"Ce",t:"Cells & Organelles",L:[
+["Cell types",["All cells: DNA, ribosomes, cytoplasm, cell membrane.","Prokaryotes (bacteria): unicellular, no nucleus or membrane-bound organelles, binary fission; may have cell wall and flagella.","Eukaryotes: nucleus and organelles; mitosis.","Plant: cell wall, chloroplasts, large vacuole. Animal: centrioles, lysosomes, no cell wall or chloroplasts."]],
+["Endosymbiotic theory",["Early cells engulfed free-living prokaryotes that became mitochondria and chloroplasts.","Evidence: own DNA, double membranes, prokaryote-sized, energy transformation."]],
+["Organelle jobs",["Nucleus: genetic info and control. Cytoplasm: suspends structures. Ribosomes: protein synthesis.","Mitochondria: ATP. Chloroplasts: photosynthesis. Vacuoles: storage and water balance. Lysosomes: break down waste. Centrioles: cell division.","ER and Golgi: process and transport products."]]],
+Q:[
+["Which structure do prokaryotic cells lack?",["Ribosomes","Cell membrane","Nucleus","DNA"],2,"Prokaryotes have no nucleus."],
+["Which is found in ALL cells?",["Nucleus","Chloroplast","Ribosomes","Cell wall"],2,"All cells have DNA, ribosomes, cytoplasm, and a membrane."],
+["Bacteria reproduce by:",["Mitosis","Binary fission","Endocytosis","Photosynthesis"],1,"Prokaryotes divide by binary fission."],
+["Which is found in plant cells but not animal cells?",["Mitochondria","Ribosomes","Chloroplasts","Cytoplasm"],2,"Animal cells lack chloroplasts."],
+["Which structure do plant and animal cells BOTH have?",["Cell wall","Mitochondria","Chloroplasts","Flagella only"],1,"Both are eukaryotes with mitochondria."],
+["Which is evidence for endosymbiotic theory?",["Mitochondria have their own DNA","Mitochondria lack membranes","Mitochondria are larger than cells","They make proteins only"],0,"Own DNA and double membranes suggest they were once prokaryotes."],
+["Ribosomes function in:",["Photosynthesis","Protein synthesis","Waste breakdown","Cell division"],1,"Ribosomes build proteins."],
+["Lysosomes:",["Produce ATP","Capture light","Break down waste","Store DNA"],2,"They digest waste."],
+["A cell has a cell wall, flagella, and no nucleus. It is most likely:",["Animal","Plant","Bacterial (prokaryotic)","Fungal"],2,"Lack of nucleus means prokaryote."],
+["The ER and Golgi apparatus are involved in:",["Processing and transporting cell products","Making ATP","Photosynthesis","Binary fission"],0,"They are eukaryotic structures that process and transport."]]},
+{c:"#a96b00",s:"Tr",t:"Membrane & Transport",L:[
+["Membrane structure",["Phospholipid bilayer with embedded proteins.","Hydrophilic phosphate heads face water; hydrophobic tails face inward.","Selective permeability regulates entry and exit. Channel and carrier proteins help.","Cholesterol keeps fluidity and stability; carbohydrate chains help recognition."]],
+["Passive transport",["No added cell energy; moves high to low (down the gradient).","Simple diffusion: through the membrane (O\u2082, CO\u2082).","Facilitated diffusion: channel or carrier proteins (glucose, amino acids, K\u207A).","Dynamic equilibrium: equal movement both ways, no net change."]],
+["Active & bulk transport",["Active transport uses energy and moves low to high with transport proteins.","Bulk transport uses ATP and vesicles: endocytosis in, exocytosis out."]]],
+Q:[
+["The cell membrane is best described as a:",["Cellulose layer","Phospholipid bilayer with embedded proteins","Single layer of DNA","Layer of starch"],1,"That is the fluid mosaic structure."],
+["In the bilayer, hydrophobic fatty acid tails face:",["Outward toward water","Inward, away from water","Into the nucleus only","Either side"],1,"Tails avoid water, so they point inward."],
+["Cholesterol in the membrane:",["Maintains fluidity and stability","Makes ATP","Copies DNA","Digests waste"],0,"It stabilizes the membrane."],
+["Selective permeability means the membrane:",["Lets everything in","Blocks everything","Regulates what enters and exits","Has no proteins"],2,"It helps maintain homeostasis."],
+["Oxygen crosses the membrane by:",["Active transport","Simple diffusion","Exocytosis","Endocytosis"],1,"Small nonpolar molecules pass directly."],
+["Glucose enters most cells through:",["Simple diffusion","Facilitated diffusion","Exocytosis","Binary fission"],1,"It is polar and needs a channel or carrier."],
+["At dynamic equilibrium:",["All movement stops","Particles move equally both ways, no net change","Energy is added","Concentration gradient grows"],1,"Particles keep moving, but net movement is zero."],
+["Active transport differs from passive because it:",["Needs no energy","Moves substances low to high using energy","Only moves water","Never uses proteins"],1,"It works against the gradient."],
+["Endocytosis:",["Releases materials out","Brings materials in using vesicles","Makes ATP","Needs no ATP"],1,"Exocytosis is the one that releases materials."],
+["Particles spread from a crowded side through the membrane with no ATP. This is:",["Active transport","Passive transport","Exocytosis","Endocytosis"],1,"Moving down the gradient without energy is passive."]]},
+{c:"#c02c62",s:"Os",t:"Osmosis & Data Interpretation",L:[
+["Osmosis",["Diffusion of water across a selectively permeable membrane, from higher to lower water concentration.","Water crosses easily; larger molecules like glucose cannot."]],
+["Tonicity",["Hypotonic outside: water enters. Animal cells swell and may lyse; plant cells become turgid.","Hypertonic outside: water leaves. Cells shrink; plant cells lose vacuole water.","Isotonic: equal solute, no net movement."]],
+["Reading diagrams",["Identify cells from structures, not shape alone.","Check membrane diagrams for gradient direction and energy.","In enzyme data, find optimal conditions at the peak rate."]]],
+Q:[
+["Osmosis is the diffusion of:",["Glucose","Water","Oxygen","Salt"],1,"Osmosis is specifically water movement."],
+["In a hypotonic solution, water moves:",["Out of the cell","Into the cell","Nowhere","Only through vesicles"],1,"Less solute outside means more water outside, so it enters."],
+["A plant cell in a hypotonic solution becomes:",["Plasmolyzed","Turgid","Isotonic","Lysed"],1,"The cell wall keeps it from bursting."],
+["An animal cell in a very hypotonic solution may:",["Shrink","Lyse","Make a wall","Stay the same"],1,"It swells and can burst."],
+["A cell in a hypertonic solution:",["Swells","Shrinks","Becomes turgid","Gains water"],1,"Water leaves toward more solute."],
+["In an isotonic solution:",["Net water moves in","Net water moves out","Water moves both ways with no net movement","Water stops moving"],2,"Equal solute means equal flow."],
+["A cell with 5% salt is in 1% salt water (salt can't cross). Net water movement is:",["Into the cell","Out of the cell","None","Cannot tell"],0,"Water moves toward the higher solute side, inside the cell."],
+["Why can water cross a membrane while glucose cannot in osmosis?",["Glucose is smaller","Water crosses and bigger molecules do not","Water is nonpolar","Membranes have no proteins"],1,"The membrane is selectively permeable."],
+["A plant cell in a hypertonic solution:",["Gains water in its vacuole","Loses water from its vacuole","Becomes turgid","Lyses"],1,"Vacuole water leaves."],
+["The best evidence to identify a cell type in a diagram is:",["Its shape only","Its structures like nucleus or cell wall","Its color","Its size only"],1,"Use structural evidence, not shape alone."]]},
+{c:"#3e5568",s:"En",t:"ATP, Photosynthesis & Respiration",L:[
+["ATP and ADP",["ATP has three phosphates; ADP has two.","Hydrolysis removes the third phosphate and releases energy.","Energy adds a phosphate to ADP to remake ATP. Think rechargeable battery."]],
+["Photosynthesis",["Chloroplasts capture light to make glucose; chlorophyll helps.","6CO\u2082 + 6H\u2082O + light \u2192 C\u2086H\u2081\u2082O\u2086 + 6O\u2082.","Temperature has an optimum; more CO\u2082 can raise the rate."]],
+["Respiration & fermentation",["Aerobic: C\u2086H\u2081\u2082O\u2086 + 6O\u2082 \u2192 6CO\u2082 + 6H\u2082O + ATP; most ATP in mitochondria.","Glycolysis: glucose to pyruvate, net 2 ATP, no oxygen needed.","Fermentation: no oxygen, less ATP. Lactic acid (muscle, bacteria); alcoholic (yeast, ethanol + CO\u2082).","Matter cycles; energy is transferred."]]],
+Q:[
+["ATP hydrolysis produces:",["ADP and a phosphate","Glucose","ATP with four phosphates","Oxygen"],0,"The third phosphate is removed."],
+["In the battery analogy, ADP is:",["Fully charged","Partly discharged","Destroyed","DNA"],1,"ATP is charged; ADP is partly discharged."],
+["The products of photosynthesis are:",["CO\u2082 and water","Glucose and oxygen","ATP and CO\u2082","Pyruvate and lactate"],1,"Plants make glucose and release O\u2082."],
+["Photosynthesis takes place in:",["Mitochondria","Ribosomes","Chloroplasts","Lysosomes"],2,"Chloroplasts hold chlorophyll."],
+["Increasing CO\u2082 availability can:",["Increase photosynthesis","Stop photosynthesis","Lower oxygen production only","Convert ATP to ADP"],0,"More CO\u2082 can increase sugar production."],
+["In eukaryotes, most ATP from aerobic respiration is made in:",["Chloroplasts","The nucleus","Mitochondria","Golgi"],2,"Mitochondria are the main site."],
+["Glycolysis yields a net of:",["2 ATP","36 ATP","0 ATP","6 ATP"],0,"It also needs no oxygen."],
+["Yeast fermentation produces:",["Lactate","Ethanol and CO\u2082","Glucose","Oxygen"],1,"That is alcoholic fermentation."],
+["Lactic acid fermentation occurs in:",["Yeast","Muscle cells","Chloroplasts","Plant roots only"],1,"Also in some bacteria."],
+["Which is correct about photosynthesis and respiration?",["Matter cycles; energy is transferred","Energy cycles; matter is lost","Both make the same products","Neither uses glucose"],0,"Products of one are reactants of the other."]]}
+];
+const app=document.getElementById("app"),tabs=document.getElementById("tabs");
+let got={},sc={};
+U.forEach((u,i)=>{got[i]=u.L.map(()=>false);sc[i]=u.Q.map(()=>null)});
+const sum=a=>a.filter(x=>x===true).length;
+function tabsHtml(cur){tabs.innerHTML=`<a href="#home" class="${cur==="home"?"on":""}">Home</a>`+U.map((u,i)=>`<a href="#u${i+1}" class="${cur==="u"+(i+1)?"on":""}">Unit ${i+1}</a>`).join("")}
+function home(){tabsHtml("home");
+ app.innerHTML=`<h1>Honors Bio Semester 1 Review</h1><p class="lead">All six units from the semester topic list. Open the lessons, tick “Got it,” then test yourself with each unit’s quiz.</p><div class="grid">`+U.map((u,i)=>{const done=sc[i].filter(x=>x!==null).length;const p=Math.round((sum(got[i].map(x=>x))+done)/(u.L.length+u.Q.length)*100);
+ return `<a class="card" style="--c:${u.c}" href="#u${i+1}"><div class="n">${i+1}</div><div class="sym">${u.s}</div><h3>${u.t}</h3><small>${u.L.length} lessons · 10 quiz questions${done?` · ${sum(sc[i])}/10 correct`:""}</small><div class="prog"><i style="width:${p}%"></i></div></a>`}).join("")+"</div>"}
+function unit(i){const u=U[i];tabsHtml("u"+(i+1));
+ app.innerHTML=`<div style="--c:${u.c}"><div class="head"><div class="sym">${u.s}</div><div><div class="sub">Unit ${i+1}</div><h1 style="font-size:clamp(1.6rem,6vw,2.4rem);margin:0">${u.t}</h1></div></div>
+ <h2>Lessons</h2>`+u.L.map((l,j)=>`<details><summary>${l[0]}</summary><div class="body"><ul>${l[1].map(x=>`<li>${x}</li>`).join("")}</ul><label class="got"><input type="checkbox" data-j="${j}" ${got[i][j]?"checked":""}> Got it</label></div></details>`).join("")+
+ `<h2>Quiz</h2><div class="score"><span id="sc"></span><button class="btn" id="rs" type="button">Reset quiz</button></div><div class="qs" id="qs"></div>
+ <div class="pn"><a class="btn" style="--c:${u.c}" href="#${i?"u"+i:"home"}">${i?"← Unit "+i:"← Home"}</a><a class="btn" style="--c:${u.c}" href="#${i<5?"u"+(i+2):"home"}">${i<5?"Unit "+(i+2)+" →":"Finish: Home"}</a></div></div>`;
+ app.querySelectorAll(".got input").forEach(e=>e.onchange=()=>{got[i][e.dataset.j]=e.checked});
+ const qs=document.getElementById("qs");
+ function upd(){const d=sc[i].filter(x=>x!==null).length;document.getElementById("sc").textContent=`Score: ${sum(sc[i])} / 10 correct (${d} answered)`}
+ function draw(){qs.innerHTML="";u.Q.forEach((q,k)=>{const d=document.createElement("div");d.className="q";d.innerHTML=`<p><span>${k+1}.</span>${q[0]}</p>`;const fb=document.createElement("div");fb.className="fb";fb.setAttribute("aria-live","polite");
+  const bs=q[1].map((o,j)=>{const b=document.createElement("button");b.type="button";b.className="opt";b.textContent=String.fromCharCode(65+j)+". "+o;
+   b.onclick=()=>{sc[i][k]=j===q[2];lock(true)};d.appendChild(b);return b});
+  function lock(ans,pick){bs.forEach((b,j)=>{b.disabled=true;if(j===q[2])b.classList.add("ok")});}
+  d.appendChild(fb);
+  bs.forEach((b,j)=>{const old=b.onclick;b.onclick=()=>{sc[i][k]=(j===q[2]);bs.forEach((x,m)=>{x.disabled=true;if(m===q[2])x.classList.add("ok")});if(j!==q[2])b.classList.add("bad");fb.style.display="block";fb.innerHTML=`<b>${j===q[2]?"Correct.":"Not quite."}</b> ${q[3]}`;upd()}});
+  qs.appendChild(d)});upd()}
+ draw();document.getElementById("rs").onclick=()=>{sc[i]=u.Q.map(()=>null);draw()}}
+function route(){const h=location.hash.slice(1),m=/^u([1-6])$/.exec(h);m?unit(+m[1]-1):home();window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+document.getElementById("theme").onclick=()=>{const r=document.documentElement,d=matchMedia("(prefers-color-scheme:dark)").matches;const cur=r.dataset.theme||(d?"dark":"light");r.dataset.theme=cur==="dark"?"light":"dark"};
+</script>
+</body>
+</html>
